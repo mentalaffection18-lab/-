@@ -1,4 +1,2 @@
-// Вставь сюда URL и anon/public key своего проекта Supabase.
-// Эти значения предназначены для клиентского приложения. Никогда не вставляй service_role key.
-window.SUPABASE_URL = "ВСТАВЬ_URL_ПРОЕКТА";
-window.SUPABASE_ANON_KEY = "ВСТАВЬ_ANON_PUBLIC_KEY";
+window.SUPABASE_URL = "https://hpnulfqhjgusnhttwgbc.supabase.co";
+window.SUPABASE_ANON_KEY = "sb_publishable_004vpu2QDaqtAtw_W_X3EA_dVoNdJhH";
