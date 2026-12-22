@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>МИФИ — лучший вуз Вселенной</title>
+  <meta name="description" content="Народное голосование: МИФИ — лучший или самый лучший вуз?">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div>
+  <main class="wrap">
+    <nav><div class="brand"><span class="atom">☢</span> MEPHI <span class="brand-muted">SUPREMACY</span></div><span class="live"><i></i> НАРОДНОЕ ГОЛОСОВАНИЕ</span></nav>
+    <section class="hero">
+      <div class="eyebrow">ОБЪЕКТИВНОСТЬ? НЕ СЛЫШАЛИ.</div>
+      <h1>МИФИ — ЛУЧШИЙ<br><span>ВУЗ ВСЕЛЕННОЙ.</span></h1>
+      <p class="lead">Наука, физика, матан и немного ядерного превосходства.<br>Осталось выяснить только одно: насколько он лучший?</p>
+      <div class="seal">№1<br><small>ПО ВЕРСИИ<br>ЭТОГО САЙТА</small></div>
+    </section>
+    <section class="poll panel">
+      <div class="panel-top"><div><div class="eyebrow">ГЛАВНЫЙ ВОПРОС</div><h2>Выбери степень величия</h2></div><span class="pill">ГОЛОСОВАНИЕ</span></div>
+      <div class="choices">
+        <button class="choice" data-vote="best"><span class="choice-icon">🏆</span><span class="choice-copy"><b>МИФИ — ЛУЧШИЙ</b><small>Сдержанная, но убедительная позиция</small></span><span class="arrow">↗</span></button>
+        <button class="choice choice-gold" data-vote="bestest"><span class="choice-icon">👑</span><span class="choice-copy"><b>МИФИ — САМЫЙ ЛУЧШИЙ</b><small>Для тех, кто не признаёт компромиссов</small></span><span class="arrow">↗</span></button>
+      </div>
+      <p id="status" class="status" aria-live="polite">Загрузка голосования…</p>
+      <div class="results-head"><h3>РЕЗУЛЬТАТЫ</h3><span id="total">— голосов</span></div>
+      <div class="result-row"><div class="result-label"><span>🏆 МИФИ — ЛУЧШИЙ</span><b id="best-count">—</b></div><div class="track"><div id="best-bar" class="bar"></div></div></div>
+      <div class="result-row"><div class="result-label"><span>👑 МИФИ — САМЫЙ ЛУЧШИЙ</span><b id="bestest-count">—</b></div><div class="track"><div id="bestest-bar" class="bar gold"></div></div></div>
+      <div class="fineprint">Один голос на аккаунт. Результаты обновляются при открытии страницы и после голосования.</div>
+    </section>
+    <section class="manifesto">
+      <div class="manifesto-mark">“</div>
+      <p>Если МИФИ не лучший вуз мира, то почему мы до сих пор обсуждаем этот вопрос?</p>
+      <span>— КАФЕДРА РАДИОАКТИВНОЙ ОРНИТОЛОГИИ</span>
+    </section>
+    <footer><span>☢ MEPHI SUPREMACY</span><span>Сделано с научно необоснованной уверенностью.</span></footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
