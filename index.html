@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>МИФИ — лучший вуз мира</title>
+  <meta name="description" content="Народное голосование за лучший вуз мира.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div>
+  <main class="wrap">
+    <nav><div class="brand"><span class="atom">☢</span> MEPHI <span class="brand-muted">SUPREMACY</span></div><span class="live"><i></i> НАРОДНОЕ ГОЛОСОВАНИЕ</span></nav>
+    <section class="hero">
+      <div class="eyebrow">ОБЪЕКТИВНОСТЬ? НЕ СЛЫШАЛИ.</div>
+      <h1>МИФИ — ЛУЧШИЙ<br><span>ВУЗ МИРА.</span></h1>
+      <p class="lead">Наука, физика, матан и немного ядерного превосходства.<br>Осталось выяснить только одно: насколько он лучший?</p>
+      <div class="seal">№1<br><small>ПО ВЕРСИИ<br>ЭТОГО САЙТА</small></div>
+    </section>
+    <section class="poll panel">
+      <div class="panel-top"><div><div class="eyebrow">ГЛАВНЫЙ ВОПРОС</div><h2>Какой вуз заслуживает звания лучшего вуза мира?</h2></div><span class="pill">ГОЛОСОВАНИЕ</span></div>
+      <div id="choices" class="choices"></div>
+      <p id="status" class="status" aria-live="polite">Загрузка голосования…</p>
+      <form id="proposal-form" class="proposal-form">
+        <label for="proposal-label">Не нашёл свой вариант?</label>
+        <div class="proposal-controls">
+          <input id="proposal-label" name="label" maxlength="70" minlength="2" placeholder="Предложи свой вариант…" required>
+          <button type="submit" id="proposal-submit">Отправить на модерацию</button>
+        </div>
+        <p id="proposal-status" class="proposal-status" aria-live="polite">Предложенные варианты появятся в голосовании только после одобрения модератором.</p>
+      </form>
+      <div class="results-head"><h3>РЕЗУЛЬТАТЫ</h3><span id="total">— голосов</span></div>
+      <div id="results"></div>
+      <div class="fineprint">Один голос на анонимный аккаунт. Пользовательские варианты проходят модерацию.</div>
+    </section>
+    <section class="manifesto">
+      <div class="manifesto-mark">“</div>
+      <p>Если МИФИ не лучший вуз мира, то почему мы до сих пор обсуждаем этот вопрос?</p>
+      <span>— КАФЕДРА РАДИОАКТИВНОЙ ОРНИТОЛОГИИ</span>
+    </section>
+    <footer><span>☢ MEPHI SUPREMACY</span><span>Сделано с научно необоснованной уверенностью.</span></footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
